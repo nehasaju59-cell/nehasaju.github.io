@@ -1,0 +1,304 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neha Saju | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+header {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    z-index: 100;
+}
+
+.logo {
+    color: #17365d;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #eaf1fb;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #17365d;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin: 10px 0;
+    color: #2563eb;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 15px 0 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #17365d;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #2563eb;
+    transform: translateY(-3px);
+}
+
+.section-title {
+    color: #17365d;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #e2eaf5;
+    color: #17365d;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+a {
+    overflow-wrap: anywhere;
+}
+
+footer {
+    text-align: center;
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Neha Saju.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Hello, I'm Neha Saju</h1>
+    <h2>BCA Final-Year Student</h2>
+    <p>
+        A motivated Computer Applications student passionate about
+        programming, technology and software development.
+        I enjoy learning new technologies and building practical
+        solutions to real-world problems.
+    </p>
+    <div>
+        <a href="#projects" class="button">View My Projects</a>
+        <a href="#contact" class="button">Contact Me</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            I am a Bachelor of Computer Applications (BCA) final-year
+            student at Yeldo Mar Baselios College, Kothamangalam,
+            affiliated with Mahatma Gandhi University, Kottayam.
+        </p>
+        <br>
+        <p>
+            I have a foundation in programming, computer applications
+            and database management. I have also completed additional
+            training in Cybersecurity and Penetration Testing.
+            I am eager to develop my technical knowledge and gain
+            practical experience in the IT industry.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>Yeldo Mar Baselios College, Kothamangalam</p>
+        <p>Mahatma Gandhi University, Kottayam</p>
+        <p>Final Year</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="card">
+        <div class="skills">
+            <span>C</span>
+            <span>Java</span>
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>MySQL</span>
+            <span>GitHub</span>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Internship Experience</h2>
+    <div class="card">
+        <h3>Tinos Software and Security Solutions LLP</h3>
+        <p>Cybersecurity Internship</p>
+        <p>
+            Gained practical exposure to cybersecurity concepts,
+            vulnerability assessment and penetration testing.
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="card">
+        <h3>Personal Expense Tracker</h3>
+        <p>A project concept for tracking expenses and managing budgets.</p>
+    </div>
+    <div class="card">
+        <h3>Women Safety Application</h3>
+        <p>A project concept for emergency alerts and location sharing.</p>
+    </div>
+    <div class="card">
+        <h3>Food Waste Management System</h3>
+        <p>A project concept connecting food donors with organisations.</p>
+    </div>
+</section>
+
+<section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+    <div class="card">
+        <ul>
+            <li>Generative AI: Unleashing the Power of Generative AI – Infosys</li>
+            <li>Introduction to Artificial Intelligence – Infosys</li>
+            <li>Cybersecurity Training and Penetration Testing</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="card">
+        <p>Email: <a href="mailto:nehasaju59@gmail.com">nehasaju59@gmail.com</a></p>
+        <p>LinkedIn:
+            <a href="https://www.linkedin.com/in/neha-saju-094421322/" target="_blank">
+                View LinkedIn Profile
+            </a>
+        </p>
+        <p>GitHub:
+            <a href="https://github.com/nehasaju59-cell" target="_blank">
+                View GitHub Profile
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Neha Saju | Personal Portfolio</p>
+    <p>Learn • Innovate • Grow</p>
+</footer>
+
+</body>
+</html>
+```
